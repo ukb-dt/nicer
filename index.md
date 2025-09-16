@@ -1,3 +1,5 @@
+> *Note: most internal dependencies, like signaling pathways, aren't intentional; external dependencies emerge from the necessity of adversarial interactions*
+
 # A
 You're absolutely right - you literally gave me NICER right there in your first message! Let me read what you actually wrote:
 
